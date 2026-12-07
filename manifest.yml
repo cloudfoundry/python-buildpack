@@ -292,21 +292,21 @@ dependencies:
   source: https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz
   source_sha256: 3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc
 - name: uv
-  version: 0.13.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.5_linux_x64_cflinuxfs4_4a873e08.tgz
-  sha256: 4a873e08d7a57cc63f6e229eeec0947f8b88f69ff75b80082c23df51b47e3625
+  version: 0.13.13
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs4_0619de83.tgz
+  sha256: '0619de838d8f76cc7a5c2cba5522de7e89033c2f951576420f7306a9e8357e4f'
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/de/f0/7565e80415f841c3500ed69d86516c7676e3b24470a218ab61b1f43071a2/uv-0.13.5.tar.gz
-  source_sha256: 979409b8c9a78df140ffb19c53f511b7a73526da8d1d5e36558833055e371c6c
+  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
+  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
 - name: uv
-  version: 0.13.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.5_linux_x64_cflinuxfs5_df0489b1.tgz
-  sha256: df0489b125d2d2e018b6c83ef135a9cc0f689c4239dca662e649c2317fda1a82
+  version: 0.13.13
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs5_1b47e7f1.tgz
+  sha256: 1b47e7f1c9b6e4ae9ddd553225c1c5c7994856a6d6c1e71b8ed236eae17c05ce
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/de/f0/7565e80415f841c3500ed69d86516c7676e3b24470a218ab61b1f43071a2/uv-0.13.5.tar.gz
-  source_sha256: 979409b8c9a78df140ffb19c53f511b7a73526da8d1d5e36558833055e371c6c
+  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
+  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
 include_files:
 - CHANGELOG
 - CONTRIBUTING.md
