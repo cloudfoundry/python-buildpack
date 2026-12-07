@@ -20,6 +20,10 @@ dependency_deprecation_dates:
   name: python
   date: 2030-10-07
   link: https://peps.python.org/pep-0745/
+- version_line: 3.15.x
+  name: python
+  date: 2031-10-07
+  link: https://peps.python.org/pep-0790/
 dependencies:
 - name: flit-core
   version: 4.2.0
@@ -72,21 +76,21 @@ dependencies:
   source: https://github.com/conda-forge/miniforge/archive/refs/tags/24.7.1-0.tar.gz
   source_sha256: ca2f3cea67d6a1dbfd6acb9743891014768b12ad774755c57fbbcbfcd1fd8200
 - name: pip
-  version: 26.2.2
-  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.2.2_linux_noarch_cflinuxfs4_d876df6b.tgz
-  sha256: d876df6b58ea3264950a319c11d4d98e9a4095a774ae9b6d98edec1563a98679
+  version: '26.3'
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.3_linux_noarch_cflinuxfs4_cadf8304.tgz
+  sha256: cadf8304a2bf8c23c8ff0eda910d444e4971d920c61a931fd613d25117c87a09
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz
-  source_sha256: 3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f
+  source: https://files.pythonhosted.org/packages/53/c7/f8d9e2e0e7c1ed8a22a10eeb3b5bf7860bc07d8446c7a978a882c5c8214b/pip-26.3.tar.gz
+  source_sha256: 6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c
 - name: pip
-  version: 26.2.2
-  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.2.2_linux_noarch_cflinuxfs5_94205d18.tgz
-  sha256: 94205d18befb483e86afe50f75cd7a48a019da986af57d77330c0f446e8f5415
+  version: '26.3'
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.3_linux_noarch_cflinuxfs5_3cf2fac0.tgz
+  sha256: 3cf2fac0802368d32b13450577f51fb2d26490ee5a6a466134744ec5af3a0311
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz
-  source_sha256: 3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f
+  source: https://files.pythonhosted.org/packages/53/c7/f8d9e2e0e7c1ed8a22a10eeb3b5bf7860bc07d8446c7a978a882c5c8214b/pip-26.3.tar.gz
+  source_sha256: 6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c
 - name: pipenv
   version: 2026.10.4
   uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.4_linux_noarch_cflinuxfs4_e1935e56.tgz
@@ -183,6 +187,22 @@ dependencies:
   - cflinuxfs5
   source: https://www.python.org/ftp/python/3.14.10/Python-3.14.10.tgz
   source_sha256: 9e4996c19ae5a3df31f10c37723661f71d3455d73bd005f79df7098e5cc13192
+- name: python
+  version: 3.15.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/python/python_3.15.2_linux_x64_cflinuxfs4_e1d116b2.tgz
+  sha256: e1d116b2f75a7091b98982b7ddaeb631726e73a7d7c65d61f8eb2d1ad366bfb9
+  cf_stacks:
+  - cflinuxfs4
+  source: https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz
+  source_sha256: f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943
+- name: python
+  version: 3.15.2
+  uri: https://buildpacks.cloudfoundry.org/dependencies/python/python_3.15.2_linux_x64_cflinuxfs5_e1ff9750.tgz
+  sha256: e1ff9750d5e7e0662ea5decceeaccf58f19d79e26551b2adcde3f38c15221935
+  cf_stacks:
+  - cflinuxfs5
+  source: https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz
+  source_sha256: f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943
 - name: setuptools
   version: 84.2.1
   uri: https://buildpacks.cloudfoundry.org/dependencies/setuptools/setuptools_84.2.1_linux_noarch_cflinuxfs4_b187c0e5.tgz
@@ -200,21 +220,21 @@ dependencies:
   source: https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz
   source_sha256: 3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc
 - name: uv
-  version: 0.13.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.5_linux_x64_cflinuxfs4_4a873e08.tgz
-  sha256: 4a873e08d7a57cc63f6e229eeec0947f8b88f69ff75b80082c23df51b47e3625
+  version: 0.13.13
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs4_0619de83.tgz
+  sha256: '0619de838d8f76cc7a5c2cba5522de7e89033c2f951576420f7306a9e8357e4f'
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/de/f0/7565e80415f841c3500ed69d86516c7676e3b24470a218ab61b1f43071a2/uv-0.13.5.tar.gz
-  source_sha256: 979409b8c9a78df140ffb19c53f511b7a73526da8d1d5e36558833055e371c6c
+  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
+  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
 - name: uv
-  version: 0.13.5
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.5_linux_x64_cflinuxfs5_df0489b1.tgz
-  sha256: df0489b125d2d2e018b6c83ef135a9cc0f689c4239dca662e649c2317fda1a82
+  version: 0.13.13
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs5_1b47e7f1.tgz
+  sha256: 1b47e7f1c9b6e4ae9ddd553225c1c5c7994856a6d6c1e71b8ed236eae17c05ce
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/de/f0/7565e80415f841c3500ed69d86516c7676e3b24470a218ab61b1f43071a2/uv-0.13.5.tar.gz
-  source_sha256: 979409b8c9a78df140ffb19c53f511b7a73526da8d1d5e36558833055e371c6c
+  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
+  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
 include_files:
 - CHANGELOG
 - CONTRIBUTING.md
