@@ -22,21 +22,21 @@ dependency_deprecation_dates:
   link: https://peps.python.org/pep-0745/
 dependencies:
 - name: flit-core
-  version: 4.1.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/flit-core/flit-core_4.1.0_linux_noarch_cflinuxfs4_ce54b91e.tgz
-  sha256: ce54b91e705926623657e7c18a40e965b381fcf141ccafce05fac82fb8562fd1
+  version: 4.2.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/flit-core/flit-core_4.2.0_linux_noarch_cflinuxfs4_a9f95a63.tgz
+  sha256: a9f95a63040ff9ff8ad43ff94032954ccfa94970245836aefaea8839f5947ac1
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/e7/91/add211b38c357bf1b94900b4f79c34661a92be65c0243d2b0a3393c5092d/flit_core-4.1.0.tar.gz
-  source_sha256: 62e12b63ead8335b37f59fabb977c7167fe476dafb5e41785dfa8c9aff843bc6
+  source: https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz
+  source_sha256: 84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460
 - name: flit-core
-  version: 4.1.0
-  uri: https://buildpacks.cloudfoundry.org/dependencies/flit-core/flit-core_4.1.0_linux_noarch_cflinuxfs5_0c64c560.tgz
-  sha256: 0c64c560d4b5d0aeb2a82f171ed9164bc022902432b8df9e6a331116d636e916
+  version: 4.2.0
+  uri: https://buildpacks.cloudfoundry.org/dependencies/flit-core/flit-core_4.2.0_linux_noarch_cflinuxfs5_7cf8b1d5.tgz
+  sha256: 7cf8b1d52e454e71aacc64f678707642e1e9ae4032029cd3e4d937d7c17687a5
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/e7/91/add211b38c357bf1b94900b4f79c34661a92be65c0243d2b0a3393c5092d/flit_core-4.1.0.tar.gz
-  source_sha256: 62e12b63ead8335b37f59fabb977c7167fe476dafb5e41785dfa8c9aff843bc6
+  source: https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz
+  source_sha256: 84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460
 - name: libffi
   version: 3.2.1
   cf_stacks:
@@ -88,21 +88,21 @@ dependencies:
   source: https://files.pythonhosted.org/packages/fa/e8/0842d757e483e895e670f655084cfe8b8c72580c6769a76b30b2789a0608/pip-26.2.2.tar.gz
   source_sha256: 3a8e5c800492787f33a4114ef54444546c340df428974ebba17e0fd47e11af2f
 - name: pipenv
-  version: 2026.10.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.3_linux_noarch_cflinuxfs4_c0d825fc.tgz
-  sha256: c0d825fc1da55c11d8a23b4372a13d505dcbfd63b14472cabc5dfc21428fd5db
+  version: 2026.10.4
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.4_linux_noarch_cflinuxfs4_e1935e56.tgz
+  sha256: e1935e5632d080c9eff8ecf48e42aed7a42ece9054131583bbdd6ae485c08772
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/38/c5/b0aa6c9d106c47a5493b547b76587b3e0909a14c9ebf29b9c4340968df0c/pipenv-2026.10.3.tar.gz
-  source_sha256: 2c18e3a76d23e53bc439e8d67ce48da1ce03f6002e378359c4f31dbd137f142e
+  source: https://files.pythonhosted.org/packages/51/5d/023a47dc5971f8d29d7436dbde97be63c92b9b2149dcd00cacf71a3ebda9/pipenv-2026.10.4.tar.gz
+  source_sha256: 8a4ea0e0dda9e1e26aff8a960b5603229bd662ecf72562fb5f9859a596370238
 - name: pipenv
-  version: 2026.10.3
-  uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.3_linux_noarch_cflinuxfs5_035008df.tgz
-  sha256: '035008df6c56296d81b54037e7ead06f50e646ccc53e828692cc9dcc621546a1'
+  version: 2026.10.4
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.4_linux_noarch_cflinuxfs5_3192d69c.tgz
+  sha256: 3192d69ce48a486eb221dc93ad452016583ec226fae190edad428a8a99393b6b
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/38/c5/b0aa6c9d106c47a5493b547b76587b3e0909a14c9ebf29b9c4340968df0c/pipenv-2026.10.3.tar.gz
-  source_sha256: 2c18e3a76d23e53bc439e8d67ce48da1ce03f6002e378359c4f31dbd137f142e
+  source: https://files.pythonhosted.org/packages/51/5d/023a47dc5971f8d29d7436dbde97be63c92b9b2149dcd00cacf71a3ebda9/pipenv-2026.10.4.tar.gz
+  source_sha256: 8a4ea0e0dda9e1e26aff8a960b5603229bd662ecf72562fb5f9859a596370238
 - name: poetry-core
   version: 2.5.0
   uri: https://buildpacks.cloudfoundry.org/dependencies/poetry-core/poetry-core_2.5.0_linux_noarch_cflinuxfs4_481925ca.tgz
