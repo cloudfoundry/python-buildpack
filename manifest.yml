@@ -220,21 +220,21 @@ dependencies:
   source: https://files.pythonhosted.org/packages/70/b3/c19426f783614d625699a4b247faf628ea9ab1db228674491767b417f9e1/setuptools-84.2.1.tar.gz
   source_sha256: 3ff8b3b5492a0aa66960f4419365a86b84e013070d4313e4d4a6894f5d64d6bc
 - name: uv
-  version: 0.13.13
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs4_0619de83.tgz
-  sha256: '0619de838d8f76cc7a5c2cba5522de7e89033c2f951576420f7306a9e8357e4f'
+  version: 0.13.14
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.14_linux_x64_cflinuxfs4_367d44fd.tgz
+  sha256: 367d44fd837565f8bb6901a65fe80e27c3a2c088b04409fe068e5405c9a790b0
   cf_stacks:
   - cflinuxfs4
-  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
-  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
+  source: https://files.pythonhosted.org/packages/78/13/5811d6842d6d8d1241312cdc670d928d0126ff3684b1ac5f2d6aefc3a876/uv-0.13.14.tar.gz
+  source_sha256: f76a7f053e938572bd68c37c863c0cf8df96f85b4ada32446943a98b058d1324
 - name: uv
-  version: 0.13.13
-  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.13_linux_x64_cflinuxfs5_1b47e7f1.tgz
-  sha256: 1b47e7f1c9b6e4ae9ddd553225c1c5c7994856a6d6c1e71b8ed236eae17c05ce
+  version: 0.13.14
+  uri: https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.14_linux_x64_cflinuxfs5_c31a9e4f.tgz
+  sha256: c31a9e4f05aee5029e3fd1b95f456bda558a4e7b7721af830b2a428080836613
   cf_stacks:
   - cflinuxfs5
-  source: https://files.pythonhosted.org/packages/d3/d3/495d1f84c27ccde40c4a18b05189488782a3796bbbf4f3e8a6567ccb6b49/uv-0.13.13.tar.gz
-  source_sha256: 27e52e46bbb9d6e50c7ddc04e8a836348d122fdd3a7b0a6b96c53ee75ea3d1d4
+  source: https://files.pythonhosted.org/packages/78/13/5811d6842d6d8d1241312cdc670d928d0126ff3684b1ac5f2d6aefc3a876/uv-0.13.14.tar.gz
+  source_sha256: f76a7f053e938572bd68c37c863c0cf8df96f85b4ada32446943a98b058d1324
 include_files:
 - CHANGELOG
 - CONTRIBUTING.md
