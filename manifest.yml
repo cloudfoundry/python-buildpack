@@ -91,6 +91,22 @@ dependencies:
   - cflinuxfs5
   source: https://files.pythonhosted.org/packages/53/c7/f8d9e2e0e7c1ed8a22a10eeb3b5bf7860bc07d8446c7a978a882c5c8214b/pip-26.3.tar.gz
   source_sha256: 6c36ae7da8695be67e3cd9f7d87919667ced53f57ce2ede75d89b5912ed2bc4c
+- name: pip
+  version: 26.3.1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.3.1_linux_noarch_cflinuxfs4_d1838ae9.tgz
+  sha256: d1838ae9a5bbeaaeeb214c83955291aa8b6d8ec71f39205793c8c1d560bdfd2e
+  cf_stacks:
+  - cflinuxfs4
+  source: https://files.pythonhosted.org/packages/a0/8b/08f444d34df3d628402a0ab6ba23de930808fe69f56f4a6cd25aecbf7609/pip-26.3.1.tar.gz
+  source_sha256: ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79
+- name: pip
+  version: 26.3.1
+  uri: https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.3.1_linux_noarch_cflinuxfs5_427a5fb5.tgz
+  sha256: 427a5fb52bdbcfef1444d81483597ae30130d46a4a40e5e7a7442b9a081b28ff
+  cf_stacks:
+  - cflinuxfs5
+  source: https://files.pythonhosted.org/packages/a0/8b/08f444d34df3d628402a0ab6ba23de930808fe69f56f4a6cd25aecbf7609/pip-26.3.1.tar.gz
+  source_sha256: ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79
 - name: pipenv
   version: 2026.10.4
   uri: https://buildpacks.cloudfoundry.org/dependencies/pipenv/pipenv_2026.10.4_linux_noarch_cflinuxfs4_e1935e56.tgz
